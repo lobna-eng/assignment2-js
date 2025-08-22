@@ -1,0 +1,23 @@
+
+.title {
+  font-family: 'Impact';
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;
+  font-size: 80px;
+}
+
+.mytitle{
+      font-weight: 400;
+  font-style: normal;
+  font-size: 35px;
+  font-family: 'Times New Roman';
+}
+.arial{
+    font-family: 'Arial';
+    font-size: 13px;
+    background-color: #0000ff;
+}
+button:hover{
+    background-color: green;
+}
